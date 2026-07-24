@@ -1,0 +1,13 @@
+{
+  "restaurant": [{"amenity": "restaurant"}, {"amenity": "cafe"}],
+  "hotel": [{"tourism": "hotel"}, {"tourism": "guest_house"}],
+  "healthcare": [{"amenity": "hospital"}, {"amenity": "clinic"}, {"healthcare": "*"}],
+  "education": [{"amenity": "school"}, {"amenity": "college"}, {"amenity": "university"}],
+  "real_estate": [{"office": "estate_agent"}],
+  "manufacturing": [{"man_made": "works"}, {"craft": "*"}],
+  "logistics": [{"office": "logistics"}, {"industrial": "warehouse"}],
+  "retail_ecommerce": [{"shop": "*"}],
+  "legal_ca_firms": [{"office": "lawyer"}, {"office": "accountant"}],
+  "startups_smb": [{"office": "company"}, {"office": "it"}],
+  "corporate_office": [{"office": "*"}]
+}

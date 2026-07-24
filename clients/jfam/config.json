@@ -1,0 +1,23 @@
+{
+    "name": "JFAM Design & Build",
+    "website": "https://www.jfam.co.in/",
+    "industry": [
+        "restaurant",
+        "hotel",
+        "healthcare",
+        "retail_ecommerce",
+        "real_estate",
+        "corporate_office"
+    ],
+    "services": [
+        "turnkey interiors",
+        "architecture",
+        "tech construction",
+        "home automation",
+        "luxury residential design",
+        "commercial design"
+    ],
+    "country": "India",
+    "notes": "Interior design & build firm, Delhi NCR. Ideal leads are businesses opening a NEW physical location, renovating an existing one, or expanding to a new outlet -- not businesses with a bad website (that's Aronix's signal, not JFAM's). Chain/franchise businesses are GOOD leads here (a new outlet = a new fit-out job), unlike Aronix where chains are usually a poor fit.",
+    "reject_chains": false
+}

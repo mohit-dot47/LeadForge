@@ -1,0 +1,27 @@
+{
+  "active_client": "aronix",
+  "free_tier_limits": {
+    "hunter_io_searches_per_month": 25,
+    "apollo_io_credits_per_month": 10000,
+    "google_places_free_credit_usd": 200,
+    "gmail_daily_send_limit": 100
+  },
+  "scoring": {
+    "weights": {
+      "no_website": 30,
+      "slow_site_speed": 20,
+      "no_mobile_optimization": 15,
+      "no_chatbot": 10,
+      "no_online_booking": 10,
+      "no_crm_detected": 10,
+      "weak_seo": 5
+    },
+    "min_score_to_enrich": 40
+  },
+  "paths": {
+    "raw": "data/raw",
+    "processed": "data/processed",
+    "scored": "data/scored",
+    "exports": "data/exports"
+  }
+}
